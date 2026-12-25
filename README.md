@@ -13,11 +13,12 @@ Some other backend, fullstack, and IoT projects I've worked on:
 - [plants-watering-system](https://github.com/blastvious/plants-watering-system) - An end-to-end IoT smart irrigation system with ESP32 firmware (C++, sensors and relay control), a FastAPI WebSocket real-time backend with Firebase integration, a hardware simulator, and a web dashboard.
 - [QuanLyHocSinh](https://github.com/blastvious/QuanLyHocSinh) - A Student Management Web API developed with ASP.NET Core 8, Entity Framework Core, PostgreSQL, and OpenAPI.
 - [SE104.Q21.DoAn](https://github.com/blastvious/SE104.Q21.DoAn) - A fullstack Student Management System using Express 5, Sequelize, MS SQL Server, JWT authentication, and Joi validation.
+- The BookVN Project *(Private repo)* - An Android bookstore app where I implemented Firestore-backed cart persistence, per-user order management, and login/logout state synchronization.
 
 My day-to-day tech stack includes:
 
 - Backend: TypeScript (NestJS), Node.js (Express), Python (FastAPI), C# (ASP.NET Core 8)
-- Data & Messaging: PostgreSQL, MS SQL Server, Firebase, WebSockets, SQLAlchemy, EF Core, Sequelize
+- Data & Messaging: PostgreSQL, MS SQL Server, Firebase (Firestore), WebSockets, SQLAlchemy, EF Core, Sequelize
 - Infra, DevOps & MLOps: Kubernetes (Kustomize, ArgoCD, Helm), Terraform, Docker, GitHub Actions, Prometheus, Grafana, Loki, PyTorch
 - Testing & Docs: Pytest, Jest, OpenAPI / Swagger
 
